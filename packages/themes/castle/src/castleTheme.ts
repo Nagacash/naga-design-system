@@ -1,10 +1,6 @@
 // Copyright (c) Meta Platforms, Inc. and affiliates.
 
-import {
-  defineTheme,
-  defineSyntaxTheme,
-  type TokenValue,
-} from '@nagadesign/core/theme';
+import {defineTheme, defineSyntaxTheme} from '@nagadesign/core/theme';
 import {castleIconRegistry} from './icons';
 import {castlePaletteRefs} from './castlePaletteRefs';
 

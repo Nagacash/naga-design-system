@@ -4,7 +4,7 @@
   "private": true,
   "license": "MIT",
   "scripts": {
-    "build": "pnpm -F @nagadesign/build build && pnpm -F @nagadesign/core build && pnpm -F @nagadesign/lab build && pnpm -F @nagadesign/charts build && pnpm -F @nagadesign/richtext build && pnpm -F @nagadesign/vega build && pnpm -F @nagadesign/native build && pnpm -F @nagadesign/theme-neutral build && pnpm -F @nagadesign/theme-matcha build && pnpm -F @nagadesign/theme-stone build && pnpm -F @nagadesign/theme-gothic build && pnpm -F @nagadesign/theme-chocolate build && pnpm -F @nagadesign/theme-y2k build && pnpm -F @nagadesign/theme-butter build && pnpm -F @nagadesign/theme-probe build && pnpm bundle:cli-themes && pnpm -F @nagadesign/cli sync:api-types",
+    "build": "pnpm -F @nagadesign/build build && pnpm -F @nagadesign/core build && pnpm -F @nagadesign/lab build && pnpm -F @nagadesign/charts build && pnpm -F @nagadesign/richtext build && pnpm -F @nagadesign/vega build && pnpm -F @nagadesign/native build && pnpm -F @nagadesign/theme-neutral build && pnpm -F @nagadesign/theme-castle build && pnpm -F @nagadesign/theme-matcha build && pnpm -F @nagadesign/theme-stone build && pnpm -F @nagadesign/theme-gothic build && pnpm -F @nagadesign/theme-chocolate build && pnpm -F @nagadesign/theme-y2k build && pnpm -F @nagadesign/theme-butter build && pnpm -F @nagadesign/theme-probe build && pnpm bundle:cli-themes && pnpm -F @nagadesign/cli sync:api-types",
     "bundle:cli-themes": "node scripts/generate-cli-themes.mjs",
     "generate:neutral-palette-refs": "node scripts/generate-neutral-palette-refs.mjs",
     "generate:cli-palette-engine": "node scripts/generate-cli-palette-engine.mjs",

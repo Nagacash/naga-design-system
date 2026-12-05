@@ -4,7 +4,7 @@ description: "Naga, a design system and UI library, is available on this compute
 ---
 
 <!-- NAGA:START -->
-<!-- naga-managed sha256:2bf23887c59daa97114635d52473b65ad74729cf1bf52240bef855996abffb3d -->
+<!-- naga-managed sha256:937ad7a17b55a2113d77a54194242b2328b05ebfc1385477f77e04076699c288 -->
 Naga, a design system and UI library, is available on this computer.
 Inside a project that has its own Naga text (an `naga-project` skill, or an Naga block in AGENTS.md or CLAUDE.md), follow that text: it knows the project's version and setup.
 Use it when you build or change UI, pick components, or style or theme an app.
