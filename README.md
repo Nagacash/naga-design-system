@@ -11,20 +11,18 @@ An open source design system that's fully customizable and built for how we buil
 **Currently in Beta** · Built on [React 19+](https://react.dev) and [StyleX](https://stylexjs.com)
 
 [![npm version](https://img.shields.io/npm/v/@nagadesign/core?label=npm&color=cb3837&logo=npm)](https://www.npmjs.com/package/@nagadesign/core)
-[![license MIT](https://img.shields.io/github/license/meta/naga?color=blue)](LICENSE)
+[![license MIT](https://img.shields.io/github/license/Nagacash/naga-design-system?color=blue)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Nagacash/naga-design-system/wiki/Contributing)
 
-[![Docs](https://img.shields.io/badge/Docs-naga-design.example-6741d9?logo=readthedocs&logoColor=white)](https://naga-design.example)
-[![Storybook](https://img.shields.io/badge/Storybook-live-ff4785?logo=storybook&logoColor=white)](https://naga-design.example/storybook/)
-[![Sandbox](https://img.shields.io/badge/Sandbox-playground-A9792B)](https://naga-design.example/sandbox/)
 
-**[Docs](https://naga-design.example)** · **[Storybook](https://naga-design.example/storybook/)** · **[Sandbox](https://naga-design.example/sandbox/)** · **[Contributing](https://github.com/Nagacash/naga-design-system/wiki/Contributing)** · **[Discord](https://discord.com/invite/XnsUcFykEP)**
 
 </div>
 
 ## Overview
 
-Naga is an open source design system that grew inside Meta over the last eight years, where it became the most-used and largest design system in the company — powering 13,000+ apps and shaped by the engineers, designers, and product teams who depend on it every day.
+Naga is an open source design system from Naga Codex. It ships accessible components, theming with the Castle look (forest-charcoal and stone, a sage accent, Fraunces headings and Geist body), and a CLI, so people and AI assistants build with the same reference.
+
+This repository began as a fork of [Astryx](https://github.com/meta/astryx), an MIT-licensed design system by Meta Platforms, Inc. See [NOTICE.md](NOTICE.md).
 
 It ships 150+ accessible components, brand-level theming, dark mode, ready-to-ship templates, and a CLI as one cohesive system. You import pre-built CSS and use typed React components — no build plugin, no styling library to adopt — and both people and AI assistants build with the same tooling.
 
@@ -127,8 +125,7 @@ Battle-tested design solutions for common interactions and workflows: table page
 
 We welcome contributions! See **[CONTRIBUTING.md](CONTRIBUTING.md)** for the full guide.
 
-Questions, or want a hand with a PR? Come find us in
-**[Discord](https://discord.com/invite/XnsUcFykEP)**.
+Questions, or want a hand with a PR? Open an issue on this repository.
 
 Our conventions and review rubrics live in the
 [Contributing wiki](https://github.com/Nagacash/naga-design-system/wiki/Contributing) —

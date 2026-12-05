@@ -2,7 +2,7 @@
 
 import {defineTheme, defineSyntaxTheme} from '@nagadesign/core/theme';
 import {castleIconRegistry} from './icons';
-import {castlePaletteRefs} from './castlePaletteRefs';
+import {castlePaletteRefs} from './castlePaletteRefs.generated';
 
 const {blue, cyan, green, neutral, orange, pink, purple, red, teal, yellow} =
   castlePaletteRefs;
