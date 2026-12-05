@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://lookaside.facebook.com/assets/naga/Naga-Banner.png" alt="Naga" width="100%" />
+<img src="assets/naga-logo.png" alt="Naga" width="180" />
 
 # Naga
 
