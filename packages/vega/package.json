@@ -3,7 +3,7 @@
   "version": "0.1.3",
   "private": true,
   "description": "Naga Vega wrapper — chart and data visualization components. Published to npm only under the @canary dist-tag for early testing; never released as a stable (latest) version.",
-  "author": "Meta Open Source",
+  "author": "Naga Codex",
   "license": "MIT",
   "homepage": "https://github.com/Nagacash/naga-design-system#readme",
   "repository": {

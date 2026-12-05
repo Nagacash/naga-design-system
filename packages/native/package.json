@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Experimental native platforms for Naga (iOS, Android, macOS, Windows) — published to npm only under the @canary dist-tag; never released as a stable (latest) version.",
-  "author": "Meta Open Source",
+  "author": "Naga Codex",
   "license": "MIT",
   "homepage": "https://github.com/Nagacash/naga-design-system#readme",
   "repository": {

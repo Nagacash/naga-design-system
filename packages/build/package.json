@@ -2,7 +2,7 @@
   "name": "@nagadesign/build",
   "version": "0.7.20",
   "description": "Build plugins for Naga source builds — babel, PostCSS, and Vite integrations",
-  "author": "Meta Open Source",
+  "author": "Naga Codex",
   "license": "MIT",
   "homepage": "https://github.com/Nagacash/naga-design-system#readme",
   "repository": {
