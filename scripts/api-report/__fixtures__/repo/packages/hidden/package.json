@@ -1,0 +1,7 @@
+{
+  "name": "@nagadesign/hidden",
+  "private": true,
+  "exports": {
+    ".": "./index.js"
+  }
+}

@@ -1,0 +1,28 @@
+/* Copyright (c) Meta Platforms, Inc. and affiliates. */
+
+/*
+ * Layer order for Naga + Tailwind coexistence.
+ *
+ * Pre-declare ALL layers upfront so CSS resolves them in the right order.
+ * Without this, Naga layers (reset, naga-base, naga-theme) are created after
+ * Tailwind's declared layers and end up with higher priority — which means
+ * Naga component styles beat Tailwind utilities. That's backwards.
+ *
+ * Desired priority (lowest → highest):
+ *   reset → theme → base → naga-base → naga-theme → components → utilities
+ *
+ * - Naga reset is lowest (it uses :where() for zero specificity anyway)
+ * - Tailwind preflight (base) sits just above the reset
+ * - Naga component styles (naga-base, naga-theme) sit in the middle
+ * - Tailwind utilities win over everything — className="bg-red-500" works
+ * - Unlayered consumer CSS always wins over all layers
+ */
+@layer reset, theme, base, naga-base, naga-theme, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "@nagadesign/core/reset.css";
+@import "@nagadesign/core/naga.css";
+@import "@nagadesign/theme-neutral/theme.css";
+@import "@nagadesign/core/tailwind-theme.css";
+@import "tailwindcss/utilities.css" layer(utilities);

@@ -1,0 +1,55 @@
+// Copyright (c) Meta Platforms, Inc. and affiliates.
+
+'use client';
+
+// In production, use useToast() hook for proper positioning, stacking, and lifecycle.
+
+import {Toast} from '@nagadesign/core/Toast';
+import {useToast} from '@nagadesign/core/Toast';
+import {Button} from '@nagadesign/core/Button';
+import {VStack, HStack} from '@nagadesign/core/Layout';
+
+export default function ToastDeduplication() {
+  const toast = useToast();
+
+  return (
+    <VStack gap={3}>
+      <Toast
+        type="info"
+        body="You are offline"
+        isAutoHide={false}
+        autoHideDuration={5000}
+        isExiting={false}
+        onDismiss={() => {}}
+      />
+      <HStack gap={3} vAlign="center">
+        <Button
+          label="Offline (ignore)"
+          variant="secondary"
+          size="sm"
+          onClick={() =>
+            toast({
+              body: 'You are offline',
+              uniqueID: 'offline',
+              collisionBehavior: 'ignore',
+              isAutoHide: false,
+            })
+          }
+        />
+        <Button
+          label="Progress (overwrite)"
+          variant="secondary"
+          size="sm"
+          onClick={() =>
+            toast({
+              body: `Uploading… ${Math.floor(Math.random() * 100)}%`,
+              uniqueID: 'upload-progress',
+              collisionBehavior: 'overwrite',
+              isAutoHide: false,
+            })
+          }
+        />
+      </HStack>
+    </VStack>
+  );
+}

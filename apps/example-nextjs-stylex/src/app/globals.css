@@ -1,0 +1,10 @@
+/* Copyright (c) Meta Platforms, Inc. and affiliates. */
+
+@import "@nagadesign/core/reset.css";
+@import "@nagadesign/core/naga.css";
+@import "@nagadesign/theme-neutral/theme.css";
+
+/* StyleX app styles are injected here. The postcss plugin declares
+   reset, naga-base, and naga-theme as layersBefore so the full layer order
+   is: reset < naga-base < naga-theme < stylex app layers. */
+@stylex;

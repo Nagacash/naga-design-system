@@ -1,0 +1,15 @@
+Results for "trash can" (3)
+name:        Icon
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Icon
+command:     pnpm exec naga component Icon
+name:        IconButton
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/IconButton
+command:     pnpm exec naga component IconButton
+name:        ButtonWithIcon
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template ButtonWithIcon --type block

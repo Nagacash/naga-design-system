@@ -1,0 +1,128 @@
+{
+  "packages/core/src/Button/Button.tsx": ["data-naga-press"],
+  "packages/core/src/Chat/ChatComposerInput.tsx": [
+    "data-naga-dictation-interim"
+  ],
+  "packages/core/src/Chat/useChatComposerTokens.ts": ["data-naga-token-id"],
+  "packages/core/src/Chat/useChatDictation.ts": [
+    "data-naga-dictation-interim"
+  ],
+  "packages/core/src/Chat/useTriggerMenu.tsx": ["data-naga-trigger-anchor"],
+  "packages/core/src/ClickableCard/ClickableCard.tsx": [
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/CodeBlock/highlightRanges.ts": [
+    "data-naga-highlight-dynamic"
+  ],
+  "packages/core/src/CodeBlock/highlightStyles.ts": [
+    "data-naga-highlight-styles"
+  ],
+  "packages/core/src/ComplexSelector/ComplexSelector.tsx": [
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/DateInput/nativeDateSegments.ts": [
+    "data-naga-date-probe"
+  ],
+  "packages/core/src/DropdownMenu/DropdownMenu.tsx": [
+    "data-naga-submenu-host",
+    "data-naga-submenu-host",
+    "data-naga-submenu-regions"
+  ],
+  "packages/core/src/DropdownMenu/DropdownMenuSubMenu.tsx": [
+    "data-naga-submenu-regions",
+    "data-naga-submenu-regions"
+  ],
+  "packages/core/src/InputGroup/groupStyles.ts": [
+    "data-naga-input-group-item",
+    "data-naga-input-group-item"
+  ],
+  "packages/core/src/MultiSelector/MultiSelector.tsx": [
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/NavItem/navItemStyles.stylex.ts": [
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/Popover/Popover.tsx": [
+    "data-naga-popover-fallback-close"
+  ],
+  "packages/core/src/Popover/usePopover.tsx": [
+    "data-naga-popover-fallback-close",
+    "data-naga-popover-fallback-close"
+  ],
+  "packages/core/src/SelectableCard/SelectableCard.tsx": [
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/Selector/Selector.tsx": [
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/Switch/Switch.tsx": [
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/TabList/Tab.tsx": [
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/Table/glidingDivider.ts": [
+    "data-naga-cell-gliding",
+    "data-naga-cell-gliding",
+    "data-naga-cell-gliding",
+    "data-naga-row-gliding",
+    "data-naga-row-gliding",
+    "data-naga-table-pinned"
+  ],
+  "packages/core/src/Table/plugins/stickyColumns/useTableStickyColumns.tsx": [
+    "data-naga-cell-gliding",
+    "data-naga-table-pinned"
+  ],
+  "packages/core/src/Thumbnail/Thumbnail.tsx": [
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/Toast/useToast.tsx": ["data-naga-toast-fallback"],
+  "packages/core/src/TopNav/TopNavItem.tsx": [
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/gestures/touchActionRule.ts": ["data-naga-touch-action"],
+  "packages/core/src/hooks/useAnnounce.ts": [
+    "data-naga-live-region",
+    "data-naga-modal-live-region"
+  ],
+  "packages/core/src/hooks/useMenuPress.ts": ["data-naga-menu-press-surface"],
+  "packages/core/src/theme/Theme.tsx": [
+    "data-naga-id",
+    "data-naga-id",
+    "data-naga-theme-prose"
+  ],
+  "packages/core/src/utils/interactionOverlay.stylex.ts": [
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press",
+    "data-naga-press"
+  ],
+  "packages/core/src/utils/pressFeedback.ts": ["data-naga-press"],
+  "packages/lab/src/Schedule/useScheduleViewPopover.ts": [
+    "data-naga-popover-fallback-close"
+  ],
+  "packages/richtext/src/internal/CodeSyntaxPlugin.tsx": [
+    "data-naga-richtext-code-syntax"
+  ]
+}

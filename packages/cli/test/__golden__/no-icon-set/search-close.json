@@ -1,0 +1,254 @@
+{
+  "apiVersion": 1,
+  "type": "search",
+  "data": {
+    "query": "close",
+    "matchCount": 54,
+    "results": [
+      {
+        "domain": "component",
+        "name": "AlertDialog",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/AlertDialog",
+        "command": "naga component AlertDialog",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "DrawerHeader",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/Drawer",
+        "command": "naga component DrawerHeader",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "BottomSheet",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/BottomSheet",
+        "command": "naga component BottomSheet",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "BottomSheetSwitcher",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/BottomSheet",
+        "command": "naga component BottomSheetSwitcher",
+        "deprecated": {
+          "replacement": "<text>",
+          "description": "<text>"
+        },
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "DialogHeader",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/Dialog",
+        "command": "naga component DialogHeader",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "Drawer",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/Drawer",
+        "command": "naga component Drawer",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "DropdownMenuSubMenu",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/DropdownMenu",
+        "command": "naga component DropdownMenuSubMenu",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "Toast",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/Toast",
+        "command": "naga component Toast",
+        "mentions": []
+      },
+      {
+        "domain": "hook",
+        "name": "createSwipe",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/Swipe",
+        "command": "naga hook createSwipe",
+        "mentions": []
+      },
+      {
+        "domain": "hook",
+        "name": "useImperativeAlertDialog",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/hooks",
+        "command": "naga hook useImperativeAlertDialog",
+        "mentions": []
+      },
+      {
+        "domain": "hook",
+        "name": "useImperativeDialog",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/hooks",
+        "command": "naga hook useImperativeDialog",
+        "mentions": []
+      },
+      {
+        "domain": "hook",
+        "name": "useKeyboardHint",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/hooks",
+        "command": "naga hook useKeyboardHint",
+        "mentions": []
+      },
+      {
+        "domain": "hook",
+        "name": "useListFocus",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/hooks",
+        "command": "naga hook useListFocus",
+        "mentions": []
+      },
+      {
+        "domain": "hook",
+        "name": "usePopover",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/Popover",
+        "command": "naga hook usePopover",
+        "mentions": []
+      },
+      {
+        "domain": "doc",
+        "name": "authoring/building-blocks/components/describe-the-component/subcomponent",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "section": "<text>",
+        "title": "<text>",
+        "command": "naga docs authoring/building-blocks/components/describe-the-component/subcomponent write-the-subcomponent-doc",
+        "parent": "naga docs authoring/building-blocks/components/describe-the-component/subcomponent --index",
+        "mentions": []
+      },
+      {
+        "domain": "doc",
+        "name": "authoring/field-reference",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "section": "<text>",
+        "title": "<text>",
+        "command": "naga docs authoring/field-reference schema-doc",
+        "parent": "naga docs authoring/field-reference --index",
+        "mentions": []
+      },
+      {
+        "domain": "doc",
+        "name": "browser-support",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "section": "<text>",
+        "title": "<text>",
+        "command": "naga docs browser-support how-these-tiers-move-over-time",
+        "parent": "naga docs browser-support --index",
+        "mentions": []
+      },
+      {
+        "domain": "doc",
+        "name": "cli/api/functions/build",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "title": "<text>",
+        "command": "naga docs cli/api/functions/build",
+        "parent": "naga docs cli/api/functions",
+        "mentions": []
+      },
+      {
+        "domain": "doc",
+        "name": "icons",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "section": "<text>",
+        "title": "<text>",
+        "command": "naga docs icons available-names",
+        "parent": "naga docs icons --index",
+        "mentions": []
+      },
+      {
+        "domain": "doc",
+        "name": "icons",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "section": "<text>",
+        "title": "<text>",
+        "command": "naga docs icons theme-overrides",
+        "parent": "naga docs icons --index",
+        "mentions": [
+          "This lets you swap the icon set (e.g."
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "answeredBy": {
+      "cli": "<version>",
+      "core": "<version>",
+      "copy": "project"
+    }
+  }
+}

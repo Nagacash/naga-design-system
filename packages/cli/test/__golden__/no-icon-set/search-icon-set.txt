@@ -1,0 +1,105 @@
+Results for "icon set" (20 of 401)
+name:        authoring/building-blocks/templates/build-the-template/template-assets/template-icons
+section:     use-naga-icon
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs authoring/building-blocks/templates/build-the-template/template-assets/template-icons use-naga-icon
+parent:      pnpm exec naga docs authoring/building-blocks/templates/build-the-template/template-assets/template-icons --index
+name:        icons
+section:     theme-overrides
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs icons theme-overrides
+parent:      pnpm exec naga docs icons --index
+name:        icons
+section:     icon-variants
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs icons icon-variants
+parent:      pnpm exec naga docs icons --index
+name:        theme
+section:     icon-sizes
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs theme icon-sizes
+parent:      pnpm exec naga docs theme --index
+name:        Icon
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Icon
+command:     pnpm exec naga component Icon
+name:        ToolbarTableFilter
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template ToolbarTableFilter --type block
+name:        icons
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs icons --index
+parent:      pnpm exec naga docs foundations
+name:        IconButton
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/IconButton
+command:     pnpm exec naga component IconButton
+name:        InfoTip
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/InfoTip
+command:     pnpm exec naga component InfoTip
+name:        useIcon
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/Icon
+command:     pnpm exec naga hook useIcon
+name:        useInputContainer
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/hooks
+command:     pnpm exec naga hook useInputContainer
+name:        useInputStatusIcon
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/hooks
+command:     pnpm exec naga hook useInputStatusIcon
+name:        icons
+section:     component-icon-slots
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs icons component-icon-slots
+parent:      pnpm exec naga docs icons --index
+name:        NavIcon
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/NavIcon
+command:     pnpm exec naga component NavIcon
+name:        BottomSheet
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/BottomSheet
+command:     pnpm exec naga component BottomSheet
+name:        BottomSheetSwitcher
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/BottomSheet
+command:     pnpm exec naga component BottomSheetSwitcher
+name:        Carousel
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Carousel
+command:     pnpm exec naga component Carousel
+name:        ChatLayout
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Chat
+command:     pnpm exec naga component ChatLayout
+name:        ChatMessageList
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Chat
+command:     pnpm exec naga component ChatMessageList
+name:        InternationalizationProvider
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/i18n
+command:     pnpm exec naga component InternationalizationProvider

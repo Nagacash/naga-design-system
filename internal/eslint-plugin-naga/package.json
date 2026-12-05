@@ -1,0 +1,21 @@
+{
+  "name": "@naga/eslint-plugin",
+  "version": "0.0.1",
+  "private": true,
+  "main": "index.js",
+  "type": "module",
+  "description": "ESLint plugin for Naga design system token enforcement",
+  "keywords": [
+    "eslint",
+    "eslint-plugin",
+    "naga",
+    "design-system",
+    "stylex"
+  ],
+  "peerDependencies": {
+    "eslint": ">=9.0.0"
+  },
+  "devDependencies": {
+    "@typescript-eslint/parser": "^8.62.1"
+  }
+}

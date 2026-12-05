@@ -1,0 +1,262 @@
+{
+  "apiVersion": 1,
+  "type": "search",
+  "data": {
+    "query": "search",
+    "matchCount": 117,
+    "results": [
+      {
+        "domain": "doc",
+        "name": "cli/api/functions/search",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "title": "<text>",
+        "command": "naga docs cli/api/functions/search",
+        "parent": "naga docs cli/api/functions",
+        "mentions": []
+      },
+      {
+        "domain": "doc",
+        "name": "cli/commands/search",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "title": "<text>",
+        "command": "naga docs cli/commands/search",
+        "parent": "naga docs cli/commands",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "ChatToolCalls",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/Chat",
+        "command": "naga component ChatToolCalls",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "CommandPalette",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/CommandPalette",
+        "command": "naga component CommandPalette",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "PowerSearch",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/PowerSearch",
+        "command": "naga component PowerSearch",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "TextInput",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/TextInput",
+        "command": "naga component TextInput",
+        "mentions": []
+      },
+      {
+        "domain": "hook",
+        "name": "usePowerSearchConfig",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/PowerSearch",
+        "command": "naga hook usePowerSearchConfig",
+        "mentions": []
+      },
+      {
+        "domain": "hook",
+        "name": "useTypeahead",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/hooks",
+        "command": "naga hook useTypeahead",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "Typeahead",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/Typeahead",
+        "command": "naga component Typeahead",
+        "mentions": []
+      },
+      {
+        "domain": "template",
+        "name": "PowerSearchContentSearch",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "displayName": "<text>",
+        "kind": "block",
+        "command": "naga template PowerSearchContentSearch --type block",
+        "isReady": true,
+        "mentions": []
+      },
+      {
+        "domain": "template",
+        "name": "PowerSearchFullFeatured",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "displayName": "<text>",
+        "kind": "block",
+        "command": "naga template PowerSearchFullFeatured --type block",
+        "isReady": true,
+        "mentions": []
+      },
+      {
+        "domain": "template",
+        "name": "PowerSearchPresetFilters",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "displayName": "<text>",
+        "kind": "block",
+        "command": "naga template PowerSearchPresetFilters --type block",
+        "isReady": true,
+        "mentions": []
+      },
+      {
+        "domain": "template",
+        "name": "PowerSearchSearchWithTable",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "displayName": "<text>",
+        "kind": "block",
+        "command": "naga template PowerSearchSearchWithTable --type block",
+        "isReady": true,
+        "mentions": []
+      },
+      {
+        "domain": "template",
+        "name": "PowerSearchShowcase",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "displayName": "<text>",
+        "kind": "block",
+        "command": "naga template PowerSearchShowcase --type block",
+        "isReady": true,
+        "mentions": []
+      },
+      {
+        "domain": "template",
+        "name": "TableFilterableTable",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "displayName": "<text>",
+        "kind": "block",
+        "command": "naga template TableFilterableTable --type block",
+        "isReady": true,
+        "mentions": []
+      },
+      {
+        "domain": "template",
+        "name": "TableInlineFilterTable",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "displayName": "<text>",
+        "kind": "block",
+        "command": "naga template TableInlineFilterTable --type block",
+        "isReady": true,
+        "mentions": []
+      },
+      {
+        "domain": "template",
+        "name": "usePowerSearchConfigHookUsage",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "displayName": "<text>",
+        "kind": "block",
+        "command": "naga template usePowerSearchConfigHookUsage --type block",
+        "isReady": true,
+        "mentions": []
+      },
+      {
+        "domain": "doc",
+        "name": "authoring/building-blocks/templates/document-the-template/template-doc-overview",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "section": "<text>",
+        "title": "<text>",
+        "command": "naga docs authoring/building-blocks/templates/document-the-template/template-doc-overview document-the-shared-fields",
+        "parent": "naga docs authoring/building-blocks/templates/document-the-template/template-doc-overview --index",
+        "mentions": []
+      },
+      {
+        "domain": "doc",
+        "name": "authoring/field-reference",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "section": "<text>",
+        "title": "<text>",
+        "command": "naga docs authoring/field-reference config",
+        "parent": "naga docs authoring/field-reference --index",
+        "mentions": [
+          "Declares which integrations to load, where to route issue links, post-codemod hooks, local debug-log and gap-report handlers, a discover source, and experimental layout components.…"
+        ]
+      },
+      {
+        "domain": "doc",
+        "name": "cli/api/enums/response-types",
+        "package": "@nagadesign/cli",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "title": "<text>",
+        "command": "naga docs cli/api/enums/response-types",
+        "parent": "naga docs cli/api/enums",
+        "mentions": []
+      }
+    ]
+  },
+  "meta": {
+    "answeredBy": {
+      "cli": "<version>",
+      "core": "<version>",
+      "copy": "project"
+    }
+  }
+}

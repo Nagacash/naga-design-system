@@ -1,0 +1,106 @@
+Results for "close" (20 of 54)
+name:        AlertDialog
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/AlertDialog
+command:     pnpm exec naga component AlertDialog
+name:        DrawerHeader
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Drawer
+command:     pnpm exec naga component DrawerHeader
+name:        BottomSheet
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/BottomSheet
+command:     pnpm exec naga component BottomSheet
+name:        BottomSheetSwitcher
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/BottomSheet
+command:     pnpm exec naga component BottomSheetSwitcher
+name:        DialogHeader
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Dialog
+command:     pnpm exec naga component DialogHeader
+name:        Drawer
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Drawer
+command:     pnpm exec naga component Drawer
+name:        DropdownMenuSubMenu
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/DropdownMenu
+command:     pnpm exec naga component DropdownMenuSubMenu
+name:        Toast
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Toast
+command:     pnpm exec naga component Toast
+name:        createSwipe
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/Swipe
+command:     pnpm exec naga hook createSwipe
+name:        useImperativeAlertDialog
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/hooks
+command:     pnpm exec naga hook useImperativeAlertDialog
+name:        useImperativeDialog
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/hooks
+command:     pnpm exec naga hook useImperativeDialog
+name:        useKeyboardHint
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/hooks
+command:     pnpm exec naga hook useKeyboardHint
+name:        useListFocus
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/hooks
+command:     pnpm exec naga hook useListFocus
+name:        usePopover
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/Popover
+command:     pnpm exec naga hook usePopover
+name:        authoring/building-blocks/components/describe-the-component/subcomponent
+section:     write-the-subcomponent-doc
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs authoring/building-blocks/components/describe-the-component/subcomponent write-the-subcomponent-doc
+parent:      pnpm exec naga docs authoring/building-blocks/components/describe-the-component/subcomponent --index
+name:        authoring/field-reference
+section:     schema-doc
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs authoring/field-reference schema-doc
+parent:      pnpm exec naga docs authoring/field-reference --index
+name:        browser-support
+section:     how-these-tiers-move-over-time
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs browser-support how-these-tiers-move-over-time
+parent:      pnpm exec naga docs browser-support --index
+name:        cli/api/functions/build
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs cli/api/functions/build
+parent:      pnpm exec naga docs cli/api/functions
+name:        icons
+section:     available-names
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs icons available-names
+parent:      pnpm exec naga docs icons --index
+name:        icons
+section:     theme-overrides
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs icons theme-overrides
+parent:      pnpm exec naga docs icons --index

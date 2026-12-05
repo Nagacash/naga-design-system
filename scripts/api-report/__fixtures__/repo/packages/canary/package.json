@@ -1,0 +1,9 @@
+{
+  "name": "@nagadesign/canary",
+  "naga": {
+    "canaryOnly": true
+  },
+  "exports": {
+    ".": "./index.js"
+  }
+}

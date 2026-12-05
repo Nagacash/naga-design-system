@@ -1,0 +1,10 @@
+{
+  "name": "naga",
+  "version": "0.1.0",
+  "description": "Tells coding agents that Naga is available through the naga command, when to use it, and where to start.",
+  "author": {"name": "Naga"},
+  "homepage": "https://github.com/Nagacash/naga-design-system",
+  "repository": "https://github.com/Nagacash/naga-design-system",
+  "license": "MIT",
+  "keywords": ["naga", "design-system", "ui"]
+}

@@ -1,0 +1,17 @@
+/* Copyright (c) Meta Platforms, Inc. and affiliates. */
+
+/*
+ * Layer order for Naga + Tailwind coexistence in Vite.
+ *
+ * Desired priority (lowest → highest):
+ *   reset → theme → base → naga-base → naga-theme → components → utilities
+ */
+@layer reset, theme, base, naga-base, naga-theme, components, utilities;
+
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "@nagadesign/core/reset.css";
+@import "@nagadesign/core/naga.css";
+@import "@nagadesign/theme-neutral/theme.css";
+@import "@nagadesign/core/tailwind-theme.css";
+@import "tailwindcss/utilities.css" layer(utilities);

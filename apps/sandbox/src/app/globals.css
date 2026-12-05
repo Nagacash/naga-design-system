@@ -1,0 +1,25 @@
+/* Copyright (c) Meta Platforms, Inc. and affiliates. */
+
+@import './layers.css';
+@import '@nagadesign/core/reset.css';
+@import '@nagadesign/core/naga.css';
+@import '@nagadesign/lab/lab.css';
+@import '@nagadesign/theme-neutral/theme.css';
+@import '@nagadesign/theme-matcha/theme.css';
+@import '@nagadesign/theme-stone/theme.css';
+@import '@nagadesign/theme-gothic/theme.css';
+@import '@nagadesign/theme-chocolate/theme.css';
+@import '@nagadesign/theme-y2k/theme.css';
+@import '@nagadesign/theme-butter/theme.css';
+@import '../themes/theme-family/unrelated-before.css';
+@import '../themes/theme-family/sandbox-ocean-family.css';
+
+@stylex;
+
+/* This equal-specificity rule is after the family import. The scoped family
+   rule must still win through scope proximity. */
+@layer naga-theme {
+  :where([data-family-order='after']) .naga-button[data-variant='primary'] {
+    background-color: var(--color-error);
+  }
+}

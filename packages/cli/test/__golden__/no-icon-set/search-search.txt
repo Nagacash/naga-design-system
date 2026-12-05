@@ -1,0 +1,95 @@
+Results for "search" (20 of 117)
+name:        cli/api/functions/search
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs cli/api/functions/search
+parent:      pnpm exec naga docs cli/api/functions
+name:        cli/commands/search
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs cli/commands/search
+parent:      pnpm exec naga docs cli/commands
+name:        ChatToolCalls
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Chat
+command:     pnpm exec naga component ChatToolCalls
+name:        CommandPalette
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/CommandPalette
+command:     pnpm exec naga component CommandPalette
+name:        PowerSearch
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/PowerSearch
+command:     pnpm exec naga component PowerSearch
+name:        TextInput
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/TextInput
+command:     pnpm exec naga component TextInput
+name:        usePowerSearchConfig
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/PowerSearch
+command:     pnpm exec naga hook usePowerSearchConfig
+name:        useTypeahead
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/hooks
+command:     pnpm exec naga hook useTypeahead
+name:        Typeahead
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Typeahead
+command:     pnpm exec naga component Typeahead
+name:        PowerSearchContentSearch
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template PowerSearchContentSearch --type block
+name:        PowerSearchFullFeatured
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template PowerSearchFullFeatured --type block
+name:        PowerSearchPresetFilters
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template PowerSearchPresetFilters --type block
+name:        PowerSearchSearchWithTable
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template PowerSearchSearchWithTable --type block
+name:        PowerSearchShowcase
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template PowerSearchShowcase --type block
+name:        TableFilterableTable
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template TableFilterableTable --type block
+name:        TableInlineFilterTable
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template TableInlineFilterTable --type block
+name:        usePowerSearchConfigHookUsage
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template usePowerSearchConfigHookUsage --type block
+name:        authoring/building-blocks/templates/document-the-template/template-doc-overview
+section:     document-the-shared-fields
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs authoring/building-blocks/templates/document-the-template/template-doc-overview document-the-shared-fields
+parent:      pnpm exec naga docs authoring/building-blocks/templates/document-the-template/template-doc-overview --index
+name:        authoring/field-reference
+section:     config
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs authoring/field-reference config
+parent:      pnpm exec naga docs authoring/field-reference --index
+name:        cli/api/enums/response-types
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs cli/api/enums/response-types
+parent:      pnpm exec naga docs cli/api/enums

@@ -1,0 +1,17 @@
+{
+  "name": "naga",
+  "description": "The Naga agent skill for Claude Code",
+  "owner": {
+    "name": "Naga"
+  },
+  "plugins": [
+    {
+      "name": "naga",
+      "displayName": "Naga",
+      "source": "./plugins/naga",
+      "description": "Tells coding agents that Naga is available through the naga command, when to use it, and where to start.",
+      "category": "development",
+      "keywords": ["naga", "design-system", "ui"]
+    }
+  ]
+}

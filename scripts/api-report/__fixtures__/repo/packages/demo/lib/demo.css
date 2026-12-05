@@ -1,0 +1,16 @@
+/* Copyright (c) Meta Platforms, Inc. and affiliates. */
+
+/* --commented-out: 1; */
+:root {
+  --demo-accent: blue;
+  --_demo-private: 1px;
+  --x1ue0wla: 0px;
+  --naga-demo-offset: 2px;
+  --xl: 24px;
+}
+.naga-chip[data-naga-theme] {
+  --demo-gap: 4px;
+}
+.naga-chip[data-naga-private] {
+  outline: none;
+}

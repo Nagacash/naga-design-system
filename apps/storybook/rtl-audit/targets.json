@@ -1,0 +1,1192 @@
+[
+  {
+    "component": "AlertDialog",
+    "storyId": "core-alertdialog--delete",
+    "dims": ["D2"],
+    "setup": {"click": "button:has-text(\"Delete item\")"},
+    "selectors": {
+      "prev": "[role=\"alertdialog\"] button:has-text(\"Cancel\")",
+      "next": "[role=\"alertdialog\"] button:has-text(\"Delete\") >> nth=-1"
+    }
+  },
+  {
+    "component": "AppShell",
+    "storyId": "core-appshell--top-nav-with-side-nav",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": ".naga-app-shell-sidenav",
+      "overlayRoot": ".naga-app-shell"
+    }
+  },
+  {
+    "component": "AspectRatio",
+    "storyId": "core-aspectratio--height-driven",
+    "dims": []
+  },
+  {
+    "component": "AvatarGroupOverflow",
+    "storyId": "core-avatargroupoverflow--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-avatar-group > .naga-avatar:first-child",
+      "next": ".naga-avatar-group-overflow"
+    }
+  },
+  {
+    "component": "BaseTypeahead",
+    "storyId": "core-basetypeahead--logical-dropdown-placement",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": "[role=\"listbox\"]",
+      "overlayRoot": "[data-base-typeahead-anchor=\"true\"]"
+    }
+  },
+  {
+    "component": "Blockquote",
+    "storyId": "core-blockquote--default",
+    "dims": ["D8"],
+    "selectors": {"subject": ".naga-blockquote"}
+  },
+  {
+    "component": "Button",
+    "storyId": "core-button--icon-with-text",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "[data-testid=\"button-leading-icon\"]",
+      "next": "[data-testid=\"button-label\"]"
+    }
+  },
+  {
+    "component": "ButtonGroup",
+    "storyId": "core-buttongroup--horizontal",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "[role=\"group\"] button:first-child",
+      "next": "[role=\"group\"] button:last-child"
+    }
+  },
+  {
+    "component": "Calendar",
+    "storyId": "core-calendar--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "button[aria-label=\"Previous month\"]",
+      "next": "button[aria-label=\"Next month\"]"
+    }
+  },
+  {
+    "component": "Carousel",
+    "storyId": "core-carousel--default",
+    "dims": ["D3"],
+    "selectors": {
+      "scroller": "[aria-roledescription=\"carousel\"] > div:first-child",
+      "nextButton": "button[aria-label=\"Scroll right\"]"
+    }
+  },
+  {
+    "component": "Center",
+    "storyId": "core-center--padding-per-edge",
+    "dims": ["D8"],
+    "selectors": {"subject": ".naga-center"}
+  },
+  {
+    "component": "Chart",
+    "storyId": "charts-chart--playground",
+    "dims": ["D2"],
+    "setup": {"args": {"legendPosition": "start"}},
+    "selectors": {"prev": "[role=\"list\"]", "next": "svg[role=\"img\"]"}
+  },
+  {
+    "component": "Chart",
+    "storyId": "lab-chart--line-chart",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "foreignObject > div > div:first-child",
+      "next": "foreignObject > div > div:last-child"
+    }
+  },
+  {
+    "component": "ChartLegend",
+    "storyId": "charts-chrome-legend--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "[role=\"listitem\"]:first-child",
+      "next": "[role=\"listitem\"]:last-child"
+    }
+  },
+  {
+    "component": "Chat",
+    "storyId": "core-chat--mixed-content",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-chat-message-bubble[data-sender=\"assistant\"]",
+      "next": ".naga-chat-message-bubble[data-sender=\"user\"]"
+    }
+  },
+  {
+    "component": "ChatEmojiPicker",
+    "storyId": "lab-chatadditions--emoji-picker",
+    "dims": ["D2"],
+    "setup": {"click": "#storybook-root button >> nth=0"},
+    "selectors": {
+      "prev": ".naga-chat-emoji-picker > div:nth-child(2) > button:nth-child(1)",
+      "next": ".naga-chat-emoji-picker > div:nth-child(2) > button:nth-child(2)"
+    }
+  },
+  {
+    "component": "ChatMessage",
+    "storyId": "core-chatmessage--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "section[aria-label=\"Density precedence\"] article[data-sender=\"assistant\"] .naga-chat-message-bubble",
+      "next": "section[aria-label=\"Density precedence\"] article[data-sender=\"user\"] .naga-chat-message-bubble"
+    }
+  },
+  {
+    "component": "ChatMessageBubble",
+    "storyId": "core-chatmessagebubble--states",
+    "dims": ["D9"],
+    "selectors": {
+      "groups": [
+        {
+          "name": "assistant",
+          "logicalSide": "inline-start",
+          "first": "[data-testid=\"assistant-group-first\"]",
+          "middle": "[data-testid=\"assistant-group-middle\"]",
+          "last": "[data-testid=\"assistant-group-last\"]"
+        },
+        {
+          "name": "user",
+          "logicalSide": "inline-end",
+          "first": "[data-testid=\"user-group-first\"]",
+          "middle": "[data-testid=\"user-group-middle\"]",
+          "last": "[data-testid=\"user-group-last\"]"
+        }
+      ]
+    }
+  },
+  {
+    "component": "ChatReactionBar",
+    "storyId": "lab-chatadditions--reactions",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-chat-reaction-bar button:has-text(\"🎉\")",
+      "next": ".naga-chat-reaction-bar button:has-text(\"👀\")"
+    }
+  },
+  {
+    "component": "ChatSendButton",
+    "storyId": "core-chatcomposer--with-streaming",
+    "dims": []
+  },
+  {
+    "component": "ChatTypingIndicator",
+    "storyId": "lab-chatadditions--typing-and-unread",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-chat-typing-indicator > span:first-child",
+      "next": ".naga-chat-typing-indicator span:has-text(\"Ana and 2 others\")"
+    }
+  },
+  {
+    "component": "ChatUnreadDivider",
+    "storyId": "lab-chatadditions--typing-and-unread",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-chat-unread-divider > span:first-child",
+      "next": ".naga-chat-unread-divider span:text-is(\"New\")"
+    }
+  },
+  {
+    "component": "CheckboxInput",
+    "storyId": "core-checkboxinput--size-comparison",
+    "dims": ["D7"],
+    "minimumTargetSize": {"width": 24, "height": 24},
+    "sizes": ["sm", "md"],
+    "selectors": {
+      "inputSelectorBySize": {
+        "sm": "[data-testid=\"checkbox-sm\"]",
+        "md": "[data-testid=\"checkbox-md\"]"
+      }
+    }
+  },
+  {
+    "component": "CheckboxList",
+    "storyId": "core-checkboxlist--rich-descriptions",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-checkbox-input",
+      "next": "[data-testid=\"checkbox-end-content\"]"
+    }
+  },
+  {
+    "component": "CheckboxListItem",
+    "storyId": "core-checkboxlist--rich-descriptions",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-checkbox-input",
+      "next": "[data-testid=\"checkbox-end-content\"]"
+    }
+  },
+  {
+    "component": "CodeBlock",
+    "storyId": "core-codeblock--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-code-block-title",
+      "next": ".naga-code-block-copy-button"
+    }
+  },
+  {
+    "component": "CodeBlock",
+    "storyId": "core-codeblock--end-content",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "[aria-label=\"Run in terminal\"]",
+      "next": ".naga-code-block-copy-button"
+    }
+  },
+  {
+    "component": "CodeBlock",
+    "storyId": "core-codeblock--end-content-headerless",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "[aria-label=\"Run in terminal\"]",
+      "next": ".naga-code-block-copy-button"
+    }
+  },
+  {
+    "component": "CommandPalette",
+    "storyId": "core-commandpalette--default",
+    "dims": ["D2"],
+    "setup": {"click": "button:has-text(\"Open Command Palette\")"},
+    "selectors": {
+      "prev": ".naga-command-palette-input > span:first-child",
+      "next": ".naga-command-palette-input > input[role=\"combobox\"]"
+    }
+  },
+  {
+    "component": "CommandPaletteFooter",
+    "storyId": "core-commandpalettefooter--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-command-palette-footer > span:first-child",
+      "next": ".naga-command-palette-footer > span:last-child"
+    }
+  },
+  {
+    "component": "CommandPaletteInput",
+    "storyId": "core-commandpaletteinput--standalone",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-command-palette-input > span:first-child",
+      "next": "[data-testid=\"input-end-content\"]"
+    }
+  },
+  {
+    "component": "CommandPaletteItem",
+    "storyId": "core-commandpaletteitem--states",
+    "dims": []
+  },
+  {
+    "component": "ComplexSelector",
+    "storyId": "core-complexselector--controlled-toolbar-trigger",
+    "dims": ["D4"],
+    "setup": {"click": "button[aria-haspopup=\"dialog\"]"},
+    "selectors": {
+      "overlay": ".naga-complex-selector-popup",
+      "overlayRoot": "button[aria-haspopup=\"dialog\"]"
+    }
+  },
+  {
+    "component": "ContextMenu",
+    "storyId": "core-contextmenu--bottom-sheet-submenu",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "button[aria-label=\"Back\"]",
+      "next": "h3:text-is(\"Share\")"
+    }
+  },
+  {
+    "component": "ContextMenuItem",
+    "storyId": "core-contextmenuitem--states",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-dropdown-menu-item .naga-icon",
+      "next": "[data-testid=\"context-menu-item-end-content\"]"
+    }
+  },
+  {
+    "component": "DateInput",
+    "storyId": "core-dateinput--clearable",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "button[aria-label=\"Open calendar\"]",
+      "next": "button[aria-label=\"Clear Event date\"]"
+    }
+  },
+  {"component": "Dialog", "storyId": "core-dialog--default", "dims": []},
+  {
+    "component": "DialogHeader",
+    "storyId": "core-dialog--default",
+    "dims": ["D2"],
+    "setup": {"click": "button:has-text(\"Open Modal\")"},
+    "selectors": {
+      "prev": ".naga-dialog-header-title-block",
+      "next": ".naga-dialog-header-end-content"
+    }
+  },
+  {
+    "component": "DiffViewer",
+    "storyId": "lab-diffviewer--character-highlight",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-diff-viewer-path",
+      "next": ".naga-diff-viewer-header span:text-is(\"+10\")"
+    }
+  },
+  {
+    "component": "Drawer",
+    "storyId": "core-drawer--sides",
+    "dims": ["D4"],
+    "setup": {"click": "button:has-text(\"Open from end\")"},
+    "selectors": {"overlay": "dialog[data-side=\"end\"]", "overlayRoot": "body"}
+  },
+  {
+    "component": "DrawerHeader",
+    "storyId": "core-drawerheader--audit",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-drawer-header .naga-heading",
+      "next": ".naga-drawer-header button[aria-label=\"Close\"]"
+    }
+  },
+  {
+    "component": "DropdownMenu",
+    "storyId": "core-dropdownmenu--alignment-end",
+    "dims": ["D4"],
+    "setup": {"click": "button:has-text(\"Row actions\")"},
+    "selectors": {"overlay": ".naga-dropdown-menu", "overlayRoot": "body"}
+  },
+  {
+    "component": "DropdownMenuCheckboxItem",
+    "storyId": "core-dropdownmenu--lab-checkbox-items",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-dropdown-menu-item .naga-icon",
+      "next": "[data-testid=\"dropdown-menu-checkbox-item-end-content\"]"
+    }
+  },
+  {
+    "component": "DropdownMenuSubMenu",
+    "storyId": "core-dropdownmenusubmenu--row-states",
+    "dims": ["D4"],
+    "setup": {"click": "[role=\"menuitem\"]:has-text(\"Share\")"},
+    "selectors": {
+      "overlay": "[data-testid=\"dropdown-menu-submenu-flyout\"]",
+      "overlayRoot": "[role=\"menu\"]"
+    }
+  },
+  {
+    "component": "FileInput",
+    "storyId": "core-fileinput--with-error-status",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-file-input > .naga-icon:not(.naga-input-status-icon)",
+      "next": ".naga-file-input > .naga-input-status-icon"
+    }
+  },
+  {
+    "component": "Grid",
+    "storyId": "core-grid--with-grid-span",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-grid > :first-child",
+      "next": ".naga-grid > :nth-child(2)"
+    }
+  },
+  {
+    "component": "GridSpan",
+    "storyId": "core-gridspan--span-matrix",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "[data-audit-case=\"rows\"]",
+      "next": "[data-audit-grid=\"rows\"] > :nth-child(4)"
+    }
+  },
+  {
+    "component": "HStack",
+    "storyId": "core-aspectratio--height-driven",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-stack > :first-child",
+      "next": ".naga-stack > :nth-child(2)"
+    }
+  },
+  {
+    "component": "HStack",
+    "storyId": "core-hstack--alignment-matrix",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "[data-audit-case=\"default\"] > [data-audit-item=\"0\"]",
+      "next": "[data-audit-case=\"default\"] > [data-audit-item=\"1\"]"
+    }
+  },
+  {
+    "component": "InputGroup",
+    "storyId": "core-inputgroup--with-prefix",
+    "dims": []
+  },
+  {
+    "component": "InputGroup",
+    "storyId": "core-inputgroup--with-prefix-and-suffix",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-input-group > .naga-input-group-text:first-child",
+      "next": ".naga-input-group > .naga-input-group-text:last-child"
+    }
+  },
+  {
+    "component": "InputGroupText",
+    "storyId": "core-inputgroup--with-prefix",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-input-group-text",
+      "next": ".naga-text-input"
+    }
+  },
+  {
+    "component": "Layer",
+    "storyId": "core-layer--placements",
+    "dims": ["D4"],
+    "setup": {
+      "click": ["button:has-text(\"end\")", "button:has-text(\"Trigger\")"]
+    },
+    "selectors": {"overlay": "[popover]:popover-open", "overlayRoot": "body"}
+  },
+  {
+    "component": "LayerProvider",
+    "storyId": "core-layer--provider",
+    "dims": []
+  },
+  {
+    "component": "Layout",
+    "storyId": "core-layout--content-width-with-start-panel",
+    "dims": []
+  },
+  {
+    "component": "Layout",
+    "storyId": "core-layout--dual-panels",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-layout-panel:first-of-type",
+      "next": ".naga-layout-panel:last-of-type"
+    }
+  },
+  {
+    "component": "LayoutContent",
+    "storyId": "core-layout--content-width-with-start-panel",
+    "dims": ["D8"],
+    "selectors": {"subject": ".naga-layout-content"}
+  },
+  {
+    "component": "LayoutPanel",
+    "storyId": "core-layout--content-width-with-start-panel",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-layout-panel",
+      "next": ".naga-layout-content"
+    }
+  },
+  {
+    "component": "Lightbox",
+    "storyId": "core-lightbox--gallery",
+    "dims": ["D2"],
+    "setup": {"click": "img, [role=button]"},
+    "selectors": {
+      "prev": "button[aria-label=\"Previous\"]",
+      "next": "button[aria-label=\"Next\"]"
+    }
+  },
+  {"component": "List", "storyId": "core-list--interactive", "dims": []},
+  {
+    "component": "ListItem",
+    "storyId": "core-list--interactive",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-list-item:first-child > :first-child",
+      "next": ".naga-list-item:first-child > :last-child"
+    }
+  },
+  {
+    "component": "LogStream",
+    "storyId": "lab-logstream--terminal-build",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "span:text-is(\"12:04:38.207\")",
+      "next": "span:text-is(\"12:04:38.207\") + span"
+    }
+  },
+  {
+    "component": "MetadataList",
+    "storyId": "core-metadatalist--basic",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-metadata-list dl > dt:first-of-type",
+      "next": ".naga-metadata-list dl > dd:first-of-type"
+    }
+  },
+  {
+    "component": "MetadataListItem",
+    "storyId": "core-metadatalist--basic",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-metadata-list-item:first-child",
+      "next": ".naga-metadata-list-item:first-child + dd"
+    }
+  },
+  {
+    "component": "MobileNav",
+    "storyId": "core-mobilenav--default",
+    "dims": ["D4"],
+    "setup": {"click": "button[aria-label=\"Open Navigation\"]"},
+    "selectors": {
+      "overlay": ".naga-mobile-nav-drawer",
+      "overlayRoot": "body"
+    }
+  },
+  {
+    "component": "MobileNavToggle",
+    "storyId": "core-mobilenav--toggle-in-app-shell",
+    "dims": []
+  },
+  {
+    "component": "MoreMenu",
+    "storyId": "core-moremenu--default",
+    "dims": ["D4"],
+    "setup": {"click": "button[aria-label=\"More options\"]"},
+    "selectors": {
+      "overlay": "[role=\"menu\"]",
+      "overlayRoot": "button[aria-label=\"More options\"]"
+    }
+  },
+  {
+    "component": "MultiSelector",
+    "storyId": "core-multiselector--default",
+    "dims": ["D4"],
+    "setup": {"click": "[role=\"combobox\"]"},
+    "selectors": {
+      "overlay": ".naga-multi-selector-popup",
+      "overlayRoot": "[role=\"combobox\"]"
+    }
+  },
+  {
+    "component": "NavHeadingMenu",
+    "storyId": "core-navmenu--with-icons",
+    "dims": ["D2"],
+    "setup": {"click": "button[aria-haspopup][aria-label^=\"Workspace\"]"},
+    "selectors": {
+      "prev": ".naga-nav-heading-menu-item svg.naga-icon >> nth=0",
+      "next": ".naga-nav-heading-menu-item span.naga-text:text-is(\"Profile\")"
+    }
+  },
+  {
+    "component": "NavHeadingMenuItem",
+    "storyId": "core-navheadingmenuitem--states",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-nav-heading-menu-item svg.naga-icon >> nth=0",
+      "next": ".naga-nav-heading-menu-item span.naga-text:text-is(\"Profile\")"
+    }
+  },
+  {
+    "component": "NumberInput",
+    "storyId": "core-numberinput--with-number-steppers",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "input[role=\"spinbutton\"]",
+      "next": "button[aria-label=\"Increment Quantity\"]"
+    }
+  },
+  {
+    "component": "Outline",
+    "storyId": "core-outline--controlled",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-outline > div[aria-hidden=\"true\"]",
+      "next": ".naga-outline > ul"
+    }
+  },
+  {
+    "component": "OverflowList",
+    "storyId": "core-overflowlist--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-overflow-list > :nth-child(1)",
+      "next": ".naga-overflow-list > :nth-child(2)"
+    }
+  },
+  {
+    "component": "Overlay",
+    "storyId": "core-overlay--bottom-strip",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": ".naga-overlay-scrim .naga-stack",
+      "overlayRoot": ".naga-overlay"
+    }
+  },
+  {
+    "component": "Pagination",
+    "storyId": "core-pagination--many-pages",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "nav.naga-pagination [aria-label=\"Go to previous page\"]",
+      "next": "nav.naga-pagination [aria-label=\"Go to next page\"]"
+    }
+  },
+  {
+    "component": "Popover",
+    "storyId": "core-popover--default",
+    "dims": ["D4"],
+    "setup": {"click": "button:has-text(\"Settings\")"},
+    "selectors": {
+      "overlay": ".naga-popover",
+      "overlayRoot": "button:has-text(\"Settings\")"
+    }
+  },
+  {
+    "component": "PowerSearch",
+    "storyId": "core-powersearch--with-date-filters",
+    "dims": ["D2"],
+    "setup": {
+      "click": [
+        "button:has-text(\"Created: is between\")",
+        "button[aria-label=\"Open calendar\"]"
+      ]
+    },
+    "selectors": {
+      "prev": "button[aria-label=\"Previous month\"]",
+      "next": "button[aria-label=\"Next month\"]"
+    }
+  },
+  {"component": "RadioList", "storyId": "core-radiolist--default", "dims": []},
+  {
+    "component": "RadioList",
+    "storyId": "core-radiolist--rich-content",
+    "dims": ["D2", "D7"],
+    "minimumTargetSize": {"width": 24, "height": 24},
+    "sizes": ["sm", "md"],
+    "selectors": {
+      "prev": "input[aria-label=\"Pro\"]",
+      "next": "[data-testid=\"radio-end-content\"]",
+      "inputSelector": "input[type=\"radio\"]"
+    }
+  },
+  {
+    "component": "RadioListItem",
+    "storyId": "core-radiolist--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-radio-list-item:first-child .naga-radio-indicator",
+      "next": ".naga-radio-list-item:first-child span:text-is(\"Email\")"
+    }
+  },
+  {
+    "component": "Resizable",
+    "storyId": "core-resizable--horizontal-split",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": ".naga-resize-handle",
+      "overlayRoot": ".naga-layout"
+    }
+  },
+  {
+    "component": "ResizeHandle",
+    "storyId": "core-resizable--horizontal-split",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": ".naga-resize-handle",
+      "overlayRoot": ".naga-layout"
+    }
+  },
+  {
+    "component": "richtext/RichTextEditor",
+    "storyId": "richtext-richtexteditor--error-status",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": ".naga-rich-text-editor > div:first-child > div:last-child",
+      "overlayRoot": ".naga-rich-text-editor"
+    }
+  },
+  {
+    "component": "richtext/RichTextEditorAutoLinkPlugin",
+    "storyId": "richtext-richtexteditor--with-auto-link",
+    "dims": []
+  },
+  {
+    "component": "richtext/RichTextEditorToolbar",
+    "storyId": "richtext-richtexteditor--with-toolbar",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "[role=\"group\"][aria-label=\"Formatting actions\"] button:first-of-type",
+      "next": "[role=\"group\"][aria-label=\"Formatting actions\"] button:last-of-type"
+    }
+  },
+  {
+    "component": "richtext/RichTextView",
+    "storyId": "richtext-richtexteditor--markdown-serializers",
+    "dims": []
+  },
+  {
+    "component": "richtext/RichTextView",
+    "storyId": "richtext-richtexteditor--view-digit-tasks",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": "[data-richtext-task-checkbox]",
+      "overlayRoot": "[data-lexical-editor] li"
+    }
+  },
+  {
+    "component": "ScrollableArea",
+    "storyId": "core-scrollablearea--rtl-behavior-probe",
+    "dims": ["D3"],
+    "selectors": {
+      "scroller": "[data-rtl-scroll-probe]",
+      "nextButton": "[data-rtl-scroll-button]"
+    }
+  },
+  {
+    "component": "Section",
+    "storyId": "core-section--asymmetric-padding",
+    "dims": ["D8"],
+    "selectors": {
+      "subject": "[data-evidence=\"padding-per-edge\"] > .naga-section"
+    }
+  },
+  {
+    "component": "SegmentedControl",
+    "storyId": "core-segmentedcontrol--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "button[role=\"radio\"][data-value=\"grid\"]",
+      "next": "button[role=\"radio\"][data-value=\"table\"]"
+    }
+  },
+  {
+    "component": "SegmentedControl",
+    "storyId": "core-segmentedcontrol--with-icons",
+    "dims": []
+  },
+  {
+    "component": "SegmentedControlItem",
+    "storyId": "core-segmentedcontrol--with-icons",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "[role=\"radio\"] svg.naga-icon",
+      "next": "[role=\"radio\"] span:text-is(\"Grid\")"
+    }
+  },
+  {
+    "component": "Selector",
+    "storyId": "core-selector--default",
+    "dims": ["D4"],
+    "setup": {"click": "[role=\"combobox\"]"},
+    "selectors": {
+      "overlay": ".naga-selector-popup",
+      "overlayRoot": "[role=\"combobox\"]"
+    }
+  },
+  {"component": "Selector", "storyId": "core-selector--with-icons", "dims": []},
+  {
+    "component": "SelectorOption",
+    "storyId": "core-selector--with-icons",
+    "dims": ["D2"],
+    "setup": {"click": "[role=\"combobox\"]"},
+    "selectors": {
+      "prev": ".naga-selector-option > span:first-child",
+      "next": ".naga-selector-option > span:nth-child(2)"
+    }
+  },
+  {
+    "component": "SideNav",
+    "storyId": "core-sidenav--collapsible-sidebar",
+    "dims": []
+  },
+  {
+    "component": "SideNav",
+    "storyId": "core-sidenav--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "a.naga-side-nav-item[href=\"/projects\"] > svg.naga-icon",
+      "next": "a.naga-side-nav-item[href=\"/projects\"] .naga-badge"
+    }
+  },
+  {
+    "component": "SideNav",
+    "storyId": "core-sidenav--section-end-content",
+    "dims": []
+  },
+  {
+    "component": "SideNavCollapseButton",
+    "storyId": "core-sidenav--collapsible-sidebar",
+    "dims": []
+  },
+  {
+    "component": "SideNavHeading",
+    "storyId": "core-sidenav--default",
+    "dims": ["D2", "D8"],
+    "selectors": {
+      "prev": ".naga-side-nav-heading .naga-nav-icon",
+      "next": ".naga-side-nav-heading span:text-is(\"My App\")",
+      "subject": ".naga-side-nav-heading"
+    }
+  },
+  {
+    "component": "SideNavItem",
+    "storyId": "core-sidenav--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-side-nav-item svg.naga-icon",
+      "next": ".naga-side-nav-item span:text-is(\"Dashboard\")"
+    }
+  },
+  {
+    "component": "SideNavSection",
+    "storyId": "core-sidenav--section-end-content",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-side-nav-section span:text-is(\"Projects\")",
+      "next": ".naga-side-nav-section .naga-badge"
+    }
+  },
+  {
+    "component": "Spinner",
+    "storyId": "core-spinner--narrow-flex-host",
+    "dims": []
+  },
+  {
+    "component": "Stack",
+    "storyId": "core-stack--horizontal",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-stack > :first-child",
+      "next": ".naga-stack > :nth-child(2)"
+    }
+  },
+  {
+    "component": "Stack",
+    "storyId": "core-stack--stack-item-fill-size",
+    "dims": []
+  },
+  {
+    "component": "StackItem",
+    "storyId": "core-stack--stack-item-fill-size",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-stack-item:first-child",
+      "next": ".naga-stack-item:last-child"
+    }
+  },
+  {
+    "component": "Stat",
+    "storyId": "lab-stat--showcase",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "span:text-is(\"$1.28M\")",
+      "next": "span:text-is(\"$1.28M\") + span"
+    }
+  },
+  {
+    "component": "Step",
+    "storyId": "core-stepper--default-horizontal",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-step:first-child .naga-step-indicator",
+      "next": ".naga-step:first-child .naga-step-label"
+    }
+  },
+  {
+    "component": "Stepper",
+    "storyId": "core-stepper--default-horizontal",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-stepper > li:first-child",
+      "next": ".naga-stepper > li:last-child"
+    }
+  },
+  {
+    "component": "Switch",
+    "storyId": "core-switch--default",
+    "dims": ["D7"],
+    "minimumTargetSize": {"width": 24, "height": 24},
+    "sizes": ["sm", "md"],
+    "selectors": {"inputSelector": "input[type=\"checkbox\"]"}
+  },
+  {
+    "component": "Switch",
+    "storyId": "core-switch--on",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": ".naga-switch-thumb",
+      "overlayRoot": ".naga-switch"
+    }
+  },
+  {
+    "component": "Tab",
+    "storyId": "core-tablist--with-icons",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-tab svg",
+      "next": ".naga-tab span:text-is(\"Home\")"
+    }
+  },
+  {"component": "Table", "storyId": "core-table--in-card", "dims": []},
+  {
+    "component": "TableCell",
+    "storyId": "core-table--in-card",
+    "dims": ["D2", "D8"],
+    "selectors": {
+      "prev": "div:nth-child(2) > .naga-card tbody tr:first-child > .naga-table-cell:first-child",
+      "next": "div:nth-child(2) > .naga-card tbody tr:first-child > .naga-table-cell:last-child",
+      "subject": "div:nth-child(2) > .naga-card tbody tr:first-child > .naga-table-cell:first-child"
+    }
+  },
+  {
+    "component": "TableHeaderCell",
+    "storyId": "core-table--in-card",
+    "dims": ["D2", "D8"],
+    "selectors": {
+      "prev": "div:nth-child(2) > .naga-card .naga-table-header-cell:first-child",
+      "next": "div:nth-child(2) > .naga-card .naga-table-header-cell:last-child",
+      "subject": "div:nth-child(2) > .naga-card .naga-table-header-cell:first-child"
+    }
+  },
+  {
+    "component": "TableSelectionToolbar",
+    "storyId": "core-tableselection--bulk-actions",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "[role=\"toolbar\"][aria-label=\"Bulk actions\"] span:text-is(\"1 selected\")",
+      "next": "[role=\"toolbar\"][aria-label=\"Bulk actions\"] button:has-text(\"Unselect All\")"
+    }
+  },
+  {
+    "component": "TabList",
+    "storyId": "core-tablist--overflow",
+    "dims": ["D3"],
+    "selectors": {
+      "scroller": ".naga-tab-strip",
+      "nextButton": ".naga-tab-scroll-button"
+    }
+  },
+  {"component": "TabList", "storyId": "core-tablist--with-icons", "dims": []},
+  {"component": "TabList", "storyId": "core-tablist--with-menu", "dims": []},
+  {
+    "component": "TabMenu",
+    "storyId": "core-tablist--with-menu",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-tab-menu span:text-is(\"More\")",
+      "next": ".naga-tab-menu .naga-icon"
+    }
+  },
+  {
+    "component": "TextArea",
+    "storyId": "core-textarea--max-length-with-value",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": ".naga-text-area-counter",
+      "overlayRoot": ".naga-text-area"
+    }
+  },
+  {
+    "component": "Thumbnail",
+    "storyId": "core-thumbnail--with-remove",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": ".naga-thumbnail .naga-button",
+      "overlayRoot": ".naga-thumbnail"
+    }
+  },
+  {
+    "component": "Toast",
+    "storyId": "core-toast--logical-placement",
+    "dims": ["D4"],
+    "setup": {"click": "button:has-text(\"Show toast\")"},
+    "selectors": {"overlay": "[data-toast-id]", "overlayRoot": "body"}
+  },
+  {
+    "component": "ToggleButton",
+    "storyId": "core-togglebutton--group-single",
+    "dims": []
+  },
+  {
+    "component": "ToggleButtonGroup",
+    "storyId": "core-togglebutton--group-single",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": "button[aria-label=\"List view\"]",
+      "next": "button[aria-label=\"Grid view\"]"
+    }
+  },
+  {
+    "component": "Tokenizer",
+    "storyId": "core-tokenizer--rtl-end-lane",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": "button[aria-label=\"Clear all\"]",
+      "overlayRoot": ".naga-tokenizer"
+    }
+  },
+  {
+    "component": "Tooltip",
+    "storyId": "core-tooltip--rtl-logical-placement",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": ".naga-tooltip",
+      "overlayRoot": "button:has-text(\"RTL placement target\")"
+    }
+  },
+  {
+    "component": "TopNav",
+    "storyId": "core-topnav--full-example",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-top-nav-heading",
+      "next": ".naga-top-nav-item"
+    }
+  },
+  {
+    "component": "TopNavHeading",
+    "storyId": "core-topnav--full-example",
+    "dims": ["D2", "D8"],
+    "selectors": {
+      "prev": ".naga-top-nav-heading > :first-child",
+      "next": ".naga-top-nav-heading > :last-child",
+      "subject": ".naga-top-nav-heading"
+    }
+  },
+  {
+    "component": "TopNavItem",
+    "storyId": "core-topnav--full-example",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-top-nav-item:has-text(\"Dashboard\") > svg",
+      "next": ".naga-top-nav-item:has-text(\"Dashboard\")"
+    }
+  },
+  {
+    "component": "TopNavMegaMenu",
+    "storyId": "core-topnavmenu--mega-menu",
+    "dims": ["D4"],
+    "setup": {"click": "button.naga-top-nav-mega-menu"},
+    "selectors": {"overlay": ".naga-popover", "overlayRoot": "body"}
+  },
+  {
+    "component": "TopNavMegaMenuFeaturedCard",
+    "storyId": "core-topnavmenu--featured-card-link-arrow",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": ".naga-top-nav-mega-menu-featured-card a > span",
+      "overlayRoot": ".naga-top-nav-mega-menu-featured-card a"
+    }
+  },
+  {
+    "component": "TopNavMegaMenuItem",
+    "storyId": "core-topnavmenu--mega-menu",
+    "dims": ["D2"],
+    "setup": {"click": "button.naga-top-nav-mega-menu"},
+    "selectors": {
+      "prev": ".naga-top-nav-mega-menu-item > :first-child",
+      "next": ".naga-top-nav-mega-menu-item > :last-child"
+    }
+  },
+  {
+    "component": "TopNavMenu",
+    "storyId": "core-topnavmenu--default",
+    "dims": ["D4"],
+    "setup": {"click": "button.naga-top-nav-menu"},
+    "selectors": {"overlay": ".naga-popover", "overlayRoot": "body"}
+  },
+  {
+    "component": "TopNavMenu",
+    "storyId": "core-topnavmenu--featured-card-link-arrow",
+    "dims": []
+  },
+  {
+    "component": "TopNavMenu",
+    "storyId": "core-topnavmenu--mega-menu",
+    "dims": []
+  },
+  {
+    "component": "Tour",
+    "storyId": "lab-tour--default",
+    "dims": ["D4"],
+    "setup": {"click": "button:has-text(\"Start tour\")"},
+    "selectors": {
+      "overlay": "[role=\"dialog\"]",
+      "overlayRoot": "button:has-text(\"Save\")"
+    }
+  },
+  {
+    "component": "Tour",
+    "storyId": "lab-tour--default",
+    "dims": ["D2"],
+    "setup": {"click": "button:has-text(\"Start tour\")"},
+    "selectors": {
+      "prev": "[role=\"dialog\"] span:text-is(\"1 of 3\")",
+      "next": "[role=\"dialog\"] span:text-is(\"1 of 3\") + div button"
+    }
+  },
+  {
+    "component": "TransferList",
+    "storyId": "lab-transferlist--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-transfer-list-panel >> nth=0",
+      "next": ".naga-transfer-list-panel >> nth=1"
+    }
+  },
+  {
+    "component": "TransferListSelector",
+    "storyId": "lab-transferlistselector--default",
+    "dims": ["D2"],
+    "selectors": {
+      "prev": ".naga-complex-selector button span:text-is(\"3 visible fields\")",
+      "next": ".naga-complex-selector-indicator-icon"
+    }
+  },
+  {
+    "component": "Typeahead",
+    "storyId": "core-typeahead--item-with-icon",
+    "dims": []
+  },
+  {
+    "component": "Typeahead",
+    "storyId": "core-typeahead--rtl-end-lane",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": "button[aria-label=\"Clear selection\"]",
+      "overlayRoot": ".naga-typeahead"
+    }
+  },
+  {
+    "component": "TypeaheadItem",
+    "storyId": "core-typeahead--item-with-icon",
+    "dims": ["D2"],
+    "setup": {"click": "[role=\"combobox\"]"},
+    "selectors": {
+      "prev": ".naga-typeahead-item > :first-child",
+      "next": ".naga-typeahead-item > :last-child"
+    }
+  },
+  {
+    "component": "VStack",
+    "storyId": "core-spinner--narrow-flex-host",
+    "dims": ["D4"],
+    "selectors": {
+      "overlay": "#storybook-root .naga-stack > .naga-stack:first-child",
+      "overlayRoot": "#storybook-root .naga-stack:has(> .naga-stack)"
+    }
+  }
+]

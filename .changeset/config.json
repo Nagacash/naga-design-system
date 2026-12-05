@@ -1,0 +1,26 @@
+{
+  "$schema": "https://unpkg.com/@changesets/config@3.0.0/schema.json",
+  "changelog": "./changelog.cjs",
+  "commit": false,
+  "fixed": [
+    [
+      "@nagadesign/build",
+      "@nagadesign/cli",
+      "@nagadesign/core",
+      "@nagadesign/richtext",
+      "@nagadesign/theme-butter",
+      "@nagadesign/theme-chocolate",
+      "@nagadesign/theme-gothic",
+      "@nagadesign/theme-matcha",
+      "@nagadesign/theme-neutral",
+      "@nagadesign/theme-stone",
+      "@nagadesign/theme-y2k"
+    ]
+  ],
+  "linked": [],
+  "access": "public",
+  "baseBranch": "main",
+  "updateInternalDependencies": "patch",
+  "ignore": ["@nagadesign/storybook", "@nagadesign/sandbox"],
+  "bumpVersionsWithWorkspaceProtocolOnly": true
+}

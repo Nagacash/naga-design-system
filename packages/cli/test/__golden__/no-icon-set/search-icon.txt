@@ -1,0 +1,94 @@
+Results for "icon" (20 of 237)
+name:        Icon
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/Icon
+command:     pnpm exec naga component Icon
+name:        icons
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs icons --index
+parent:      pnpm exec naga docs foundations
+name:        IconButton
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/IconButton
+command:     pnpm exec naga component IconButton
+name:        InfoTip
+domain:      component
+package:     @nagadesign/core
+import:      @nagadesign/core/InfoTip
+command:     pnpm exec naga component InfoTip
+name:        useIcon
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/Icon
+command:     pnpm exec naga hook useIcon
+name:        useInputContainer
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/hooks
+command:     pnpm exec naga hook useInputContainer
+name:        useInputStatusIcon
+domain:      hook
+package:     @nagadesign/core
+import:      @nagadesign/core/hooks
+command:     pnpm exec naga hook useInputStatusIcon
+name:        icons
+section:     theme-overrides
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs icons theme-overrides
+parent:      pnpm exec naga docs icons --index
+name:        icons
+section:     icon-variants
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs icons icon-variants
+parent:      pnpm exec naga docs icons --index
+name:        icons
+section:     component-icon-slots
+domain:      doc
+package:     @nagadesign/cli
+command:     pnpm exec naga docs icons component-icon-slots
+parent:      pnpm exec naga docs icons --index
+name:        BaseTypeaheadCustomSearch
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template BaseTypeaheadCustomSearch --type block
+name:        BaseTypeaheadMenu
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template BaseTypeaheadMenu --type block
+name:        BottomSheetSnapPoints
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template BottomSheetSnapPoints --type block
+name:        BreadcrumbsDeepHierarchy
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template BreadcrumbsDeepHierarchy --type block
+name:        BreadcrumbsWithIcons
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template BreadcrumbsWithIcons --type block
+name:        ButtonFloating
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template ButtonFloating --type block
+name:        ButtonGroupShowcase
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template ButtonGroupShowcase --type block
+name:        ButtonWithIcon
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template ButtonWithIcon --type block
+name:        CenterHorizontal
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template CenterHorizontal --type block
+name:        CenterInsideACard
+domain:      template
+package:     @nagadesign/core
+command:     pnpm exec naga template CenterInsideACard --type block

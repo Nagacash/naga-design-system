@@ -1,0 +1,52 @@
+{
+  "apiVersion": 1,
+  "type": "search",
+  "data": {
+    "query": "trash can",
+    "matchCount": 3,
+    "results": [
+      {
+        "domain": "component",
+        "name": "Icon",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/Icon",
+        "command": "naga component Icon",
+        "mentions": []
+      },
+      {
+        "domain": "component",
+        "name": "IconButton",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "import": "@nagadesign/core/IconButton",
+        "command": "naga component IconButton",
+        "mentions": []
+      },
+      {
+        "domain": "template",
+        "name": "ButtonWithIcon",
+        "package": "@nagadesign/core",
+        "score": "<text>",
+        "reason": "<text>",
+        "description": "<text>",
+        "displayName": "<text>",
+        "kind": "block",
+        "command": "naga template ButtonWithIcon --type block",
+        "isReady": true,
+        "mentions": []
+      }
+    ]
+  },
+  "meta": {
+    "answeredBy": {
+      "cli": "<version>",
+      "core": "<version>",
+      "copy": "project"
+    }
+  }
+}

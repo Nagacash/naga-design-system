@@ -1,0 +1,142 @@
+{
+  "apiVersion": 1,
+  "type": "discover.list",
+  "data": [],
+  "meta": {
+    "configured": false,
+    "available": [
+      {
+        "name": "@nagadesign/richtext",
+        "package": "@nagadesign/richtext",
+        "components": [
+          "RichTextEditor",
+          "RichTextEditorAutoLinkPlugin",
+          "RichTextEditorToolbar",
+          "RichTextView"
+        ],
+        "version": "<version>",
+        "description": "Naga rich text — a Lexical-based rich text editor and viewer, styled with Naga design tokens.",
+        "templates": [
+          "RichTextEditorShowcase"
+        ],
+        "source": "Naga",
+        "install": "pnpm add @nagadesign/richtext@<version>"
+      },
+      {
+        "name": "@nagadesign/theme-butter",
+        "package": "@nagadesign/theme-butter",
+        "components": [],
+        "version": "<version>",
+        "description": "Warm, creamy yellows with a friendly blue accent. Playful enough for consumer surfaces, soft enough to stay readable.",
+        "themes": [
+          "butter"
+        ],
+        "source": "Naga",
+        "install": "pnpm add @nagadesign/theme-butter@<version>"
+      },
+      {
+        "name": "@nagadesign/theme-chocolate",
+        "package": "@nagadesign/theme-chocolate",
+        "components": [],
+        "version": "<version>",
+        "description": "Warm chocolate theme for Naga — rich brown palette with Fraunces headings, Albert Sans body, and Lucide icons",
+        "themes": [
+          "chocolate"
+        ],
+        "source": "Naga",
+        "install": "pnpm add @nagadesign/theme-chocolate@<version>"
+      },
+      {
+        "name": "@nagadesign/theme-gothic",
+        "package": "@nagadesign/theme-gothic",
+        "components": [],
+        "version": "<version>",
+        "description": "Deep blue-grays and a signature display serif. Dramatic and editorial, for surfaces that want to be remembered.",
+        "themes": [
+          "gothic"
+        ],
+        "source": "Naga",
+        "install": "pnpm add @nagadesign/theme-gothic@<version>"
+      },
+      {
+        "name": "@nagadesign/theme-matcha",
+        "package": "@nagadesign/theme-matcha",
+        "components": [],
+        "version": "<version>",
+        "description": "Earthy greens with a calm, organic feel. Naturalistic and grounded, great for wellness or content-first apps.",
+        "themes": [
+          "matcha"
+        ],
+        "source": "Naga",
+        "install": "pnpm add @nagadesign/theme-matcha@<version>"
+      },
+      {
+        "name": "@nagadesign/theme-neutral",
+        "package": "@nagadesign/theme-neutral",
+        "components": [],
+        "version": "<version>",
+        "description": "Restrained warm grays. Minimal and quiet, so the content stays the focus.",
+        "themes": [
+          "neutral"
+        ],
+        "source": "Naga",
+        "install": "pnpm add @nagadesign/theme-neutral@<version>"
+      },
+      {
+        "name": "@nagadesign/theme-stone",
+        "package": "@nagadesign/theme-stone",
+        "components": [],
+        "version": "<version>",
+        "description": "Warm stone and slate, earthy and understated, with just enough character to feel handcrafted.",
+        "themes": [
+          "stone"
+        ],
+        "source": "Naga",
+        "install": "pnpm add @nagadesign/theme-stone@<version>"
+      },
+      {
+        "name": "@nagadesign/theme-y2k",
+        "package": "@nagadesign/theme-y2k",
+        "components": [],
+        "version": "<version>",
+        "description": "Hot pinks, lime greens, and Poppins. Bubbly, playful, and unmistakably retro.",
+        "themes": [
+          "y2k"
+        ],
+        "source": "Naga",
+        "install": "pnpm add @nagadesign/theme-y2k@<version>"
+      },
+      {
+        "name": "@acme/glyphs",
+        "package": "@acme/glyphs",
+        "components": [],
+        "version": "1.0.0",
+        "themes": [
+          "glyph-theme"
+        ],
+        "source": "acme",
+        "install": "pnpm add @acme/glyphs"
+      }
+    ],
+    "sources": [
+      {
+        "name": "acme",
+        "from": "naga.config",
+        "status": "fresh",
+        "generatedAt": "2026-01-01T00:00:00.000Z",
+        "complete": true
+      },
+      {
+        "name": "Naga",
+        "from": "@nagadesign/cli",
+        "status": "fresh",
+        "complete": true
+      }
+    ],
+    "answeredBy": {
+      "cli": "<version>",
+      "core": "<version>",
+      "copy": "project"
+    }
+  }
+}

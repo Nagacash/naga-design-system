@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "jsx": "react-jsx",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "skipLibCheck": true,
+    "paths": {
+      "@nagadesign/core": ["../../packages/core/src"],
+      "@nagadesign/core/*": ["../../packages/core/src/*"],
+      "@nagadesign/theme/neutral": ["../../packages/themes/neutral/src/source.ts"],
+      "@stylexjs/stylex": ["../../node_modules/@stylexjs/stylex"]
+    }
+  },
+  "include": ["**/*.tsx"]
+}
